@@ -1,0 +1,5 @@
+# actionlint 1.7.12 does not know the ubuntu-26.04 label yet (GitHub-hosted, GA since September 2026). This list is
+# only for the linter; no self-hosted runner has this name. Remove it with the first actionlint release that knows it.
+self-hosted-runner:
+  labels:
+    - ubuntu-26.04
